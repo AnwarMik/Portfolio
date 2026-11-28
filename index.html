@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!--  صورة الموقع عند مشاركة الرابط -->
+    <meta property="og:title" content="ملف أعمالي | أنوار ميكائيل">
+    <meta property="og:description" content="أهلاً بك في ملف أعمالي. هنا أشارككم مشاريعي وخبراتي ومهاراتي.">
+    <meta property="og:image" content="preview.jpg">
+    <meta property="og:type" content="website">
+    
+    <title>ملف أعمالي | أنوار ميكائيل</title>
+    
+    <!--  خط من جوجل -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <!-- أيقونات FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!--  شاشة الترحيب الإبداعية -->
+    <div id="welcome-screen">
+        <div class="welcome-content">
+            <h1>أهلاً بك في ملف أعمالي</h1>
+            <div class="loader"></div>
+        </div>
+    </div>
+
+    <!-- الهيدر -->
+    <header>
+        <div class="logo">أنوار<span>ميكائيل</span></div>
+        
+        <nav id="navbar">
+            <ul>
+                <li><a href="#about" class="nav-link">نبذة عني</a></li>
+                <li><a href="#projects" class="nav-link">المشاريع</a></li>
+                <li><a href="#experience" class="nav-link">الخبرات</a></li>
+                <li><a href="#skills" class="nav-link">المهارات</a></li>
+                <li><a href="#contact" class="nav-link">التواصل</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <!--  زر الوضع الداكن/الفاتح -->
+            <button id="theme-toggle" aria-label="تبديل الوضع">
+                <i class="fas fa-moon"></i>
+            </button>
+            <!-- زر القائمة للجوال -->
+            <button id="menu-toggle" aria-label="القائمة">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- قسم البداية (Hero) -->
+        <section id="hero" class="section fade-in">
+            <div class="hero-content">
+                <span class="greeting">  أهلاً بك </span>
+                <h1>أنوار ميكائيل </h1>
+                <p> طالبة هندسة برمجيات بجامعة ام القرى مهتمة بتطوير الواجهات والحوسبة السحابية </p>
+                <div class="hero-buttons">
+                    <!--    السيرة الذاتية -->
+                    <a href="cv.pdf" class="btn primary-btn" download>تحميل السيرة الذاتية <i class="fas fa-download"></i></a>
+                    <a href="#contact" class="btn secondary-btn">تواصل معي</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="abstract-shape"></div>
+            </div>
+        </section>
+
+        <!--  قسم نبذة عني -->
+        <section id="about" class="section bg-light-pink fade-in">
+            <div class="container">
+                <h2 class="section-title">نبذة عني</h2>
+                <div class="about-grid">
+                    <div class="about-text">
+                      <p>طالبة في كلية الحاسبات مهتمة بجميع مراحل تطوير البرمجيات مع خبرة بسيطة في مجال الذكاء الاصطناعي .</p>
+                        <p>أعمل حاليا على تطوير نفسي في مجال الواجهات الأمامية و الحوسبة السحابية. <p>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>+2</h3>
+                            <p>سنوات خبرة</p>
+                        </div>
+                        <div class="stat">
+                            <h3>+2</h3>
+                            <p>مشروع مكتمل</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم المشاريع -->
+        <section id="projects" class="section bg-light-green fade-in">
+            <div class="container">
+                <h2 class="section-title">المشاريع</h2>
+                
+                <!--  أزرار التصنيف -->
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">الكل</button>
+                    <button class="filter-btn" data-filter="App">تطبيقات</button>
+                    <button class="filter-btn" data-filter="web">ويب</button>
+                </div>
+
+                <!--  قالب المشاريع -->
+                <div class="projects-grid">
+                    <!-- مشروع ويب 1 -->
+                    <div class="project-card" data-category="web">
+                        <div class="project-img-placeholder"><i class="fas fa-laptop-code"></i></div>
+                        <div class="project-info">
+                            <h3> FlyBook </h3>
+                            <p >موقع الإلكتروني لحجز تذاكر طيران   باستخدام تقنيات الويب الحديثة، مع واجهة احترافية   .</p>
+                            <div class="skills">
+                                <span>HTML</span> <span>CSS</span> <span>JavaScript</span>
+                            </div>
+                            <a href="https://anwarmik.github.io/FlyBook/" class="project-link" target="_blank">عرض المشروع <i class="fas fa-arrow-left"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- مشروع ويب2   -->
+                    <div class="project-card" data-category="web">
+                        <div class="project-img-placeholder"><i class="fas fa-laptop-code"></i></div>
+                        <div class="project-info">
+                            <h3>Diet traker  </h3>
+                            <p>موقع الإلكتروني لحساب السعرات الحرارية للوجبات الغذائية    .</p>
+                            <div class="skills">
+                                <span>HTML</span> <span>CSS</span> <span>JavaScript</span>
+                            </div>
+                            <a href="https://anwarmik.github.io/Diet-traker/" class="project-link" target="_blank">عرض المشروع <i class="fas fa-arrow-left"></i></a>
+                        </div>
+                    </div>
+                    
+                    <!-- مشروع تطبيق 1 -->
+                    <div class="project-card" data-category="App">
+                        <div class="project-img-placeholder"><i class="fas fa-laptop-code"></i></div>
+                        <div class="project-info">
+                            <h3>   Mobile Application</h3>
+                            <p>  مشروع تطبيق جوال قيد الانشاء .</p>
+                            <div class="skills">
+                                <span>Flutter</span> <span>Dart</span> 
+                            </div>
+                            <a href="#" class="project-link" target="_blank">عرض المشروع <i class="fas fa-arrow-left"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--  قسم الخبرات -->
+        <section id="experience" class="section bg-light-beige fade-in">
+            <div class="container">
+                <h2 class="section-title">الخبرات</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <h3>مطور برمجيات </h3>
+                        <span class="date"> 2026-2027 </span>
+                        <p> YUSUR Project |   قيادة فريق تطوير مشروع التخرج لبناء نظام متكامل  (قيد الانشاء) .</p>
+                    </div>
+                     </div>
+            </div>
+        </section>
+
+        <!--  قسم المهارات -->
+        <section id="skills" class="section bg-light-blue fade-in">
+            <div class="container">
+                <h2 class="section-title">المهارات</h2>
+                <div class="skills-container">
+                    <div class="skill-category">
+                        <h3><i class="fas fa-code"></i> تطوير الواجهات</h3>
+                        <div class="skill-tags">
+                            <span>HTML5</span> <span>CSS3</span> <span>JavaScript</span> 
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3><i class="fas fa-server"></i> البرمجة الخلفية</h3>
+                        <div class="skill-tags">
+                            <span>Java</span> <span>Node.js</span> <span>MySQL</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3><i class="fas fa-pencil-ruler"></i>  تصميم الواجهات</h3>
+                        <div class="skill-tags">
+                            <span>UI/UX</span> <span>Figma</span> <span>Flutter</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- . قسم التواصل -->
+        <section id="contact" class="section bg-light-purple fade-in">
+            <div class="container">
+                <h2 class="section-title">التواصل</h2>
+                <p class="contact-desc">يسعدني تواصلك معي لأي فرصة أو استفسار. أنا متاح دائماً.</p>
+                <div class="contact-links">
+                    <a href="mailto:anoawad99@gmail.com" class="contact-card">
+                        <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                        <span> Email</span>
+                        <p>anoawad99@gmail.com</p>
+                    </a>
+                    <a href="https://www.linkedin.com/in/anwar-mikaeil-9893a3325?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" class="contact-card">
+                        <div class="icon-box"><i class="fab fa-linkedin"></i></div>
+                        <span>Linkedin </span>
+                        <p>AnwarMikaeil</p>
+                    </a>
+                    <a href="https://github.com/AnwarMik" target="_blank" class="contact-card">
+                   <div class="icon-box"><i class="fab fa-github"></i></div>
+                   <span>Github</span>
+                   <p>AnwarMik</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 3. الفوتر -->
+    <footer>
+        <div class="footer-content">
+            <p>جميع الحقوق محفوظة &copy; 2026  أنوار ميكائيل</p>
+            
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+      
